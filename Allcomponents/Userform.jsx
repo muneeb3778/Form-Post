@@ -47,6 +47,8 @@ export default function FormPost() {
         onChangeText={(text) => handleChange('phone', text)}
       />
       <Button title="Submit" onPress={handleSubmit} />
+      <Button title="Submit" onPress={handleSubmit} />
+      <Button title="Submit" onPress={handleSubmit} />
     </View>
   );
 }
