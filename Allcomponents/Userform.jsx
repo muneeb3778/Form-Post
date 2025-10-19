@@ -39,15 +39,6 @@ export default function FormPost() {
         keyboardType="email-address"
         onChangeText={(text) => handleChange('email', text)}
       />
-      <TextInput
-        placeholder="Phone"
-        style={styles.input}
-        value={formData.phone}
-        keyboardType="phone-pad"
-        onChangeText={(text) => handleChange('phone', text)}
-      />
-      <Button title="Submit" onPress={handleSubmit} />
-      <Button title="Submit" onPress={handleSubmit} />
       <Button title="Submit" onPress={handleSubmit} />
     </View>
   );
