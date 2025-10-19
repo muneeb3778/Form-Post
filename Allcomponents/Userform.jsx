@@ -49,6 +49,8 @@ export default function FormPost() {
       <Button title="Submit" onPress={handleSubmit} />
       <Button title="Submit" onPress={handleSubmit} />
       <Button title="Submit" onPress={handleSubmit} />
+      <Button title="Submit" onPress={handleSubmit} />
+      <Button title="Submit" onPress={handleSubmit} />
     </View>
   );
 }
