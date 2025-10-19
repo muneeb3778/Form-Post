@@ -46,7 +46,7 @@ export default function FormPost() {
         keyboardType="phone-pad"
         onChangeText={(text) => handleChange('phone', text)}
       />
-      <Button title="Submit" onPress={handleSubmit} />
+      <Button title="press" onPress={handleSubmit} />
     </View>
   );
 }
