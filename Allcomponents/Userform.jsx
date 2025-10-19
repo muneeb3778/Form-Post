@@ -39,6 +39,13 @@ export default function FormPost() {
         keyboardType="email-address"
         onChangeText={(text) => handleChange('email', text)}
       />
+      <TextInput
+        placeholder="Phone"
+        style={styles.input}
+        value={formData.phone}
+        keyboardType="phone-pad"
+        onChangeText={(text) => handleChange('phone', text)}
+      />
       <Button title="Submit" onPress={handleSubmit} />
     </View>
   );
@@ -46,8 +53,10 @@ export default function FormPost() {
 
 const styles = StyleSheet.create({
   container: {
+    flex:1,
     paddingTop: 50,
     paddingHorizontal: 20,
+    backgroundColor:"beige"
   },
   input: {
     borderBottomWidth: 1,
